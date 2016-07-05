@@ -1,4 +1,4 @@
-`
+
     
     public class ActionFilterAttribute
     {
@@ -7,4 +7,3 @@
         Task<IHttpResult> ActionInvoke(ActionContext context, Func<Task<IHttpResult>> continuation)
     }
     
-`
