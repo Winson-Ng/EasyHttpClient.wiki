@@ -1,4 +1,5 @@
-
+### Allow you intercept the method invocation action,
+Usage for example caching, logging. 
     
     public class ActionFilterAttribute
     {
